@@ -16,10 +16,10 @@ From a target git repository:
 
 ```powershell
 Set-Location C:\path\to\target-repo
-node C:\Users\kolos\IdeaProjects\Colossus\ralph-codex\bin\ralph-codex.js init
-node C:\Users\kolos\IdeaProjects\Colossus\ralph-codex\bin\ralph-codex.js plan --from docs\implementation-plan.md
-node C:\Users\kolos\IdeaProjects\Colossus\ralph-codex\bin\ralph-codex.js doctor
-node C:\Users\kolos\IdeaProjects\Colossus\ralph-codex\bin\ralph-codex.js run --max-iterations 10
+node C:\path\to\ralph-codex\bin\ralph-codex.js init
+node C:\path\to\ralph-codex\bin\ralph-codex.js plan --from docs\implementation-plan.md
+node C:\path\to\ralph-codex\bin\ralph-codex.js doctor
+node C:\path\to\ralph-codex\bin\ralph-codex.js run --max-iterations 10
 ```
 
 `init` creates `.ralph/`, including `PRD.md`, `progress.md`, and `PROMPT.md`, and adds `.ralph/` to `.git/info/exclude`. It does not edit tracked `.gitignore`.
